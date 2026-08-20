@@ -1,0 +1,456 @@
+{"_e":"root:init","_t":1787098799325,"format":"v0-jsonl","version":"57.0.16"}
+{"_e":"env:mode","_t":1787098799326,"nodeEnv":"development","babelEnv":"development","mode":"development"}
+{"_e":"env:load","_t":1787098799328,"mode":"development","files":[],"env":{}}
+{"_e":"devserver:start","_t":1787098801608,"mode":"development","web":true,"baseUrl":"","asyncRoutes":false,"routerRoot":"../..\\..\\src\\app","serverComponents":false,"serverActions":false,"serverRendering":true,"apiRoutes":false,"exporting":false}
+{"_e":"metro:config","_t":1787098806211,"serverRoot":"../..\\..","projectRoot":"../..\\..","exporting":false,"flags":{"autolinkingModuleResolution":false,"serverActions":false,"serverComponents":false,"reactCompiler":true,"optimizeGraph":false,"treeshaking":false,"logbox":false}}
+{"_e":"expo:dev-tools-plugin:load","_t":1787098807959,"plugins":[]}
+{"_e":"metro:instantiate","_t":1787098814809,"atlas":false,"workers":6,"host":"::","port":8081}
+{"_e":"metro:bundling:started","_t":1787098820882,"id":"2","platform":"web","environment":null,"entry":"node_modules\\expo-router\\entry.js"}
+{"_e":"metro:bundling:progress","_t":1787098820882,"id":"2","progress":0,"total":1,"current":0}
+{"_e":"metro:bundling:started","_t":1787098820883,"id":"3","platform":"web","environment":"node","entry":"node_modules\\expo\\node_modules\\@expo\\cli\\node_modules\\@expo\\router-server\\node\\render.js"}
+{"_e":"metro:bundling:progress","_t":1787098820883,"id":"2","progress":0,"total":1,"current":0}
+{"_e":"metro:bundling:progress","_t":1787098820883,"id":"3","progress":0,"total":1,"current":0}
+{"_e":"metro:bundling:progress","_t":1787098820887,"id":"2","progress":0,"total":1,"current":0}
+{"_e":"metro:bundling:progress","_t":1787098820887,"id":"3","progress":0,"total":1,"current":0}
+{"_e":"metro:bundling:progress","_t":1787098820995,"id":"2","progress":0,"total":1,"current":0}
+{"_e":"metro:bundling:progress","_t":1787098820995,"id":"3","progress":0,"total":1,"current":0}
+{"_e":"metro:bundling:progress","_t":1787098823485,"id":"2","progress":0.010000000000000002,"total":1,"current":1}
+{"_e":"metro:bundling:progress","_t":1787098823485,"id":"3","progress":0,"total":1,"current":0}
+{"_e":"metro:bundling:progress","_t":1787098823586,"id":"2","progress":0.1111111111111111,"total":12,"current":4}
+{"_e":"metro:bundling:progress","_t":1787098823586,"id":"3","progress":0,"total":1,"current":0}
+{"_e":"metro:bundling:progress","_t":1787098823699,"id":"2","progress":0.1111111111111111,"total":12,"current":4}
+{"_e":"metro:bundling:progress","_t":1787098823700,"id":"3","progress":0.08506944444444446,"total":24,"current":7}
+{"_e":"metro:bundling:progress","_t":1787098823807,"id":"2","progress":0.1111111111111111,"total":12,"current":4}
+{"_e":"metro:bundling:progress","_t":1787098823807,"id":"3","progress":0.14317019722425128,"total":37,"current":14}
+{"_e":"metro:bundling:progress","_t":1787098823920,"id":"2","progress":0.1111111111111111,"total":12,"current":4}
+{"_e":"metro:bundling:progress","_t":1787098823920,"id":"3","progress":0.14317019722425128,"total":46,"current":16}
+{"_e":"metro:bundling:progress","_t":1787098824019,"id":"2","progress":0.1111111111111111,"total":12,"current":4}
+{"_e":"metro:bundling:progress","_t":1787098824019,"id":"3","progress":0.14317019722425128,"total":76,"current":21}
+{"_e":"metro:bundling:progress","_t":1787098824119,"id":"2","progress":0.1111111111111111,"total":12,"current":4}
+{"_e":"metro:bundling:progress","_t":1787098824119,"id":"3","progress":0.14317019722425128,"total":88,"current":24}
+{"_e":"metro:bundling:progress","_t":1787098824222,"id":"2","progress":0.1111111111111111,"total":12,"current":4}
+{"_e":"metro:bundling:progress","_t":1787098824222,"id":"3","progress":0.14317019722425128,"total":123,"current":34}
+{"_e":"metro:bundling:progress","_t":1787098824332,"id":"2","progress":0.1111111111111111,"total":12,"current":4}
+{"_e":"metro:bundling:progress","_t":1787098824332,"id":"3","progress":0.14317019722425128,"total":128,"current":35}
+{"_e":"metro:bundling:progress","_t":1787098824454,"id":"2","progress":0.20661157024793386,"total":33,"current":15}
+{"_e":"metro:bundling:progress","_t":1787098824454,"id":"3","progress":0.14317019722425128,"total":128,"current":35}
+{"_e":"metro:bundling:progress","_t":1787098824564,"id":"2","progress":0.20661157024793386,"total":51,"current":17}
+{"_e":"metro:bundling:progress","_t":1787098824564,"id":"3","progress":0.14317019722425128,"total":128,"current":35}
+{"_e":"metro:bundling:progress","_t":1787098824668,"id":"2","progress":0.20661157024793386,"total":54,"current":22}
+{"_e":"metro:bundling:progress","_t":1787098824668,"id":"3","progress":0.14317019722425128,"total":128,"current":35}
+{"_e":"metro:bundling:progress","_t":1787098824768,"id":"2","progress":0.20661157024793386,"total":57,"current":23}
+{"_e":"metro:bundling:progress","_t":1787098824768,"id":"3","progress":0.14317019722425128,"total":128,"current":35}
+{"_e":"metro:bundling:progress","_t":1787098824868,"id":"2","progress":0.20661157024793386,"total":57,"current":23}
+{"_e":"metro:bundling:progress","_t":1787098824869,"id":"3","progress":0.14317019722425128,"total":186,"current":59}
+{"_e":"metro:bundling:progress","_t":1787098824969,"id":"2","progress":0.20661157024793386,"total":57,"current":23}
+{"_e":"metro:bundling:progress","_t":1787098824969,"id":"3","progress":0.14317019722425128,"total":213,"current":75}
+{"_e":"metro:bundling:progress","_t":1787098825070,"id":"2","progress":0.20661157024793386,"total":57,"current":23}
+{"_e":"metro:bundling:progress","_t":1787098825070,"id":"3","progress":0.14317019722425128,"total":274,"current":83}
+{"_e":"metro:bundling:progress","_t":1787098825170,"id":"2","progress":0.20661157024793386,"total":57,"current":23}
+{"_e":"metro:bundling:progress","_t":1787098825170,"id":"3","progress":0.14317019722425128,"total":296,"current":106}
+{"_e":"metro:bundling:progress","_t":1787098825270,"id":"2","progress":0.20661157024793386,"total":133,"current":35}
+{"_e":"metro:bundling:progress","_t":1787098825270,"id":"3","progress":0.14317019722425128,"total":296,"current":106}
+{"_e":"metro:bundling:progress","_t":1787098825371,"id":"2","progress":0.20661157024793386,"total":180,"current":52}
+{"_e":"metro:bundling:progress","_t":1787098825371,"id":"3","progress":0.14317019722425128,"total":296,"current":106}
+{"_e":"metro:bundling:progress","_t":1787098825473,"id":"2","progress":0.20661157024793386,"total":204,"current":59}
+{"_e":"metro:bundling:progress","_t":1787098825473,"id":"3","progress":0.14317019722425128,"total":296,"current":106}
+{"_e":"metro:bundling:progress","_t":1787098825573,"id":"2","progress":0.20661157024793386,"total":204,"current":59}
+{"_e":"metro:bundling:progress","_t":1787098825573,"id":"3","progress":0.21874353170549315,"total":387,"current":181}
+{"_e":"metro:bundling:progress","_t":1787098825673,"id":"2","progress":0.20661157024793386,"total":204,"current":59}
+{"_e":"metro:bundling:progress","_t":1787098825673,"id":"3","progress":0.25755624999999993,"total":400,"current":203}
+{"_e":"metro:bundling:progress","_t":1787098825775,"id":"2","progress":0.20661157024793386,"total":209,"current":65}
+{"_e":"metro:bundling:progress","_t":1787098825775,"id":"3","progress":0.25755624999999993,"total":400,"current":203}
+{"_e":"metro:bundling:progress","_t":1787098825874,"id":"2","progress":0.20661157024793386,"total":243,"current":72}
+{"_e":"metro:bundling:progress","_t":1787098825874,"id":"3","progress":0.25755624999999993,"total":400,"current":203}
+{"_e":"metro:bundling:progress","_t":1787098825974,"id":"2","progress":0.20661157024793386,"total":243,"current":72}
+{"_e":"metro:bundling:progress","_t":1787098825974,"id":"3","progress":0.2993022180216775,"total":446,"current":244}
+{"_e":"metro:bundling:progress","_t":1787098826077,"id":"2","progress":0.20661157024793386,"total":243,"current":72}
+{"_e":"metro:bundling:progress","_t":1787098826077,"id":"3","progress":0.32581960404592725,"total":459,"current":262}
+{"_e":"metro:bundling:progress","_t":1787098826177,"id":"2","progress":0.20661157024793386,"total":294,"current":99}
+{"_e":"metro:bundling:progress","_t":1787098826177,"id":"3","progress":0.32581960404592725,"total":459,"current":262}
+{"_e":"metro:bundling:progress","_t":1787098826277,"id":"2","progress":0.20661157024793386,"total":331,"current":132}
+{"_e":"metro:bundling:progress","_t":1787098826277,"id":"3","progress":0.32581960404592725,"total":459,"current":262}
+{"_e":"metro:bundling:progress","_t":1787098826378,"id":"2","progress":0.20661157024793386,"total":331,"current":132}
+{"_e":"metro:bundling:progress","_t":1787098826378,"id":"3","progress":0.3595123603675061,"total":492,"current":295}
+{"_e":"metro:bundling:progress","_t":1787098826483,"id":"2","progress":0.20661157024793386,"total":353,"current":157}
+{"_e":"metro:bundling:progress","_t":1787098826483,"id":"3","progress":0.3595123603675061,"total":492,"current":295}
+{"_e":"metro:bundling:progress","_t":1787098826583,"id":"2","progress":0.21451523545706372,"total":380,"current":176}
+{"_e":"metro:bundling:progress","_t":1787098826583,"id":"3","progress":0.3595123603675061,"total":492,"current":295}
+{"_e":"metro:bundling:progress","_t":1787098826683,"id":"2","progress":0.22840951256535671,"total":385,"current":184}
+{"_e":"metro:bundling:progress","_t":1787098826683,"id":"3","progress":0.3595123603675061,"total":492,"current":295}
+{"_e":"metro:bundling:progress","_t":1787098826789,"id":"2","progress":0.2525575281132861,"total":392,"current":197}
+{"_e":"metro:bundling:progress","_t":1787098826789,"id":"3","progress":0.3595123603675061,"total":492,"current":295}
+{"_e":"metro:bundling:progress","_t":1787098826889,"id":"2","progress":0.2525575281132861,"total":392,"current":197}
+{"_e":"metro:bundling:progress","_t":1787098826889,"id":"3","progress":0.469032062090855,"total":568,"current":389}
+{"_e":"metro:bundling:progress","_t":1787098826989,"id":"2","progress":0.29329556930958417,"total":421,"current":228}
+{"_e":"metro:bundling:progress","_t":1787098826989,"id":"3","progress":0.469032062090855,"total":568,"current":389}
+{"_e":"metro:bundling:progress","_t":1787098827097,"id":"2","progress":0.29329556930958417,"total":421,"current":228}
+{"_e":"metro:bundling:progress","_t":1787098827097,"id":"3","progress":0.48362493236105025,"total":591,"current":411}
+{"_e":"metro:bundling:progress","_t":1787098827197,"id":"2","progress":0.3165724952355404,"total":423,"current":238}
+{"_e":"metro:bundling:progress","_t":1787098827197,"id":"3","progress":0.48362493236105025,"total":591,"current":411}
+{"_e":"metro:bundling:progress","_t":1787098827299,"id":"2","progress":0.3389827160493827,"total":450,"current":262}
+{"_e":"metro:bundling:progress","_t":1787098827299,"id":"3","progress":0.48362493236105025,"total":591,"current":411}
+{"_e":"metro:bundling:progress","_t":1787098827399,"id":"2","progress":0.35300502442184134,"total":478,"current":284}
+{"_e":"metro:bundling:progress","_t":1787098827399,"id":"3","progress":0.48362493236105025,"total":591,"current":411}
+{"_e":"metro:bundling:progress","_t":1787098827499,"id":"2","progress":0.35300502442184134,"total":478,"current":284}
+{"_e":"metro:bundling:progress","_t":1787098827499,"id":"3","progress":0.5339351478702957,"total":635,"current":464}
+{"_e":"metro:bundling:progress","_t":1787098827599,"id":"2","progress":0.3553548873597889,"total":515,"current":307}
+{"_e":"metro:bundling:progress","_t":1787098827599,"id":"3","progress":0.5339351478702957,"total":635,"current":464}
+{"_e":"metro:bundling:progress","_t":1787098827703,"id":"2","progress":0.3553548873597889,"total":515,"current":307}
+{"_e":"metro:bundling:progress","_t":1787098827704,"id":"3","progress":0.5470072483208729,"total":649,"current":480}
+{"_e":"metro:bundling:progress","_t":1787098827806,"id":"2","progress":0.4184021779687953,"total":538,"current":348}
+{"_e":"metro:bundling:progress","_t":1787098827806,"id":"3","progress":0.5470072483208729,"total":649,"current":480}
+{"_e":"metro:bundling:progress","_t":1787098827906,"id":"2","progress":0.4320347416767307,"total":569,"current":374}
+{"_e":"metro:bundling:progress","_t":1787098827906,"id":"3","progress":0.5470072483208729,"total":649,"current":480}
+{"_e":"metro:bundling:progress","_t":1787098828006,"id":"2","progress":0.45137975366974803,"total":579,"current":389}
+{"_e":"metro:bundling:progress","_t":1787098828006,"id":"3","progress":0.5470072483208729,"total":649,"current":480}
+{"_e":"metro:bundling:progress","_t":1787098828106,"id":"2","progress":0.45137975366974803,"total":579,"current":389}
+{"_e":"metro:bundling:progress","_t":1787098828106,"id":"3","progress":0.5976057542377144,"total":705,"current":545}
+{"_e":"metro:bundling:progress","_t":1787098828208,"id":"2","progress":0.48626133935862015,"total":598,"current":417}
+{"_e":"metro:bundling:progress","_t":1787098828208,"id":"3","progress":0.5976057542377144,"total":705,"current":545}
+{"_e":"metro:bundling:progress","_t":1787098828310,"id":"2","progress":0.5071525272632136,"total":601,"current":428}
+{"_e":"metro:bundling:progress","_t":1787098828310,"id":"3","progress":0.5976057542377144,"total":705,"current":545}
+{"_e":"metro:bundling:progress","_t":1787098828413,"id":"2","progress":0.5071525272632136,"total":601,"current":428}
+{"_e":"metro:bundling:progress","_t":1787098828413,"id":"3","progress":0.6446645530640239,"total":756,"current":607}
+{"_e":"metro:bundling:progress","_t":1787098828513,"id":"2","progress":0.6171632455715054,"total":611,"current":480}
+{"_e":"metro:bundling:progress","_t":1787098828514,"id":"3","progress":0.6446645530640239,"total":756,"current":607}
+{"_e":"metro:bundling:progress","_t":1787098828627,"id":"2","progress":0.634807323682993,"total":615,"current":490}
+{"_e":"metro:bundling:progress","_t":1787098828627,"id":"3","progress":0.6446645530640239,"total":756,"current":607}
+{"_e":"metro:bundling:progress","_t":1787098828732,"id":"2","progress":0.634807323682993,"total":615,"current":490}
+{"_e":"metro:bundling:progress","_t":1787098828732,"id":"3","progress":0.6721045369694018,"total":777,"current":637}
+{"_e":"metro:bundling:progress","_t":1787098828833,"id":"2","progress":0.634807323682993,"total":649,"current":515}
+{"_e":"metro:bundling:progress","_t":1787098828834,"id":"3","progress":0.6721045369694018,"total":777,"current":637}
+{"_e":"metro:bundling:progress","_t":1787098828933,"id":"2","progress":0.634807323682993,"total":649,"current":515}
+{"_e":"metro:bundling:progress","_t":1787098828933,"id":"3","progress":0.7067898817448508,"total":791,"current":665}
+{"_e":"metro:bundling:progress","_t":1787098829038,"id":"2","progress":0.6732412886259039,"total":663,"current":544}
+{"_e":"metro:bundling:progress","_t":1787098829038,"id":"3","progress":0.7067898817448508,"total":791,"current":665}
+{"_e":"metro:bundling:progress","_t":1787098829137,"id":"2","progress":0.6732412886259039,"total":663,"current":544}
+{"_e":"metro:bundling:progress","_t":1787098829137,"id":"3","progress":0.7202508074275382,"total":793,"current":673}
+{"_e":"metro:bundling:progress","_t":1787098829237,"id":"2","progress":0.6732412886259039,"total":663,"current":544}
+{"_e":"metro:bundling:progress","_t":1787098829237,"id":"3","progress":0.7202508074275382,"total":811,"current":687}
+{"_e":"metro:bundling:progress","_t":1787098829337,"id":"2","progress":0.7049203949346788,"total":692,"current":581}
+{"_e":"metro:bundling:progress","_t":1787098829337,"id":"3","progress":0.7202508074275382,"total":811,"current":687}
+{"_e":"metro:bundling:progress","_t":1787098829440,"id":"2","progress":0.7049203949346788,"total":692,"current":581}
+{"_e":"metro:bundling:progress","_t":1787098829440,"id":"3","progress":0.7860779551860265,"total":829,"current":735}
+{"_e":"metro:bundling:progress","_t":1787098829539,"id":"2","progress":0.733640175459903,"total":697,"current":597}
+{"_e":"metro:bundling:progress","_t":1787098829539,"id":"3","progress":0.7860779551860265,"total":829,"current":735}
+{"_e":"metro:bundling:progress","_t":1787098829640,"id":"2","progress":0.7469897959183674,"total":700,"current":605}
+{"_e":"metro:bundling:progress","_t":1787098829640,"id":"3","progress":0.7860779551860265,"total":829,"current":735}
+{"_e":"metro:bundling:progress","_t":1787098829741,"id":"2","progress":0.7776709572896081,"total":711,"current":627}
+{"_e":"metro:bundling:progress","_t":1787098829741,"id":"3","progress":0.7860779551860265,"total":829,"current":735}
+{"_e":"metro:bundling:progress","_t":1787098829841,"id":"2","progress":0.7776709572896081,"total":711,"current":627}
+{"_e":"metro:bundling:progress","_t":1787098829841,"id":"3","progress":0.8737703141776039,"total":843,"current":788}
+{"_e":"metro:bundling:progress","_t":1787098829941,"id":"2","progress":0.7776709572896081,"total":711,"current":627}
+{"_e":"metro:bundling:progress","_t":1787098829942,"id":"3","progress":0.8877728395336419,"total":848,"current":799}
+{"_e":"metro:bundling:progress","_t":1787098830043,"id":"2","progress":0.7776709572896081,"total":711,"current":627}
+{"_e":"metro:bundling:progress","_t":1787098830043,"id":"3","progress":0.9131856494016946,"total":856,"current":818}
+{"_e":"metro:bundling:progress","_t":1787098830169,"id":"2","progress":0.7776709572896081,"total":711,"current":627}
+{"_e":"metro:bundling:progress","_t":1787098830169,"id":"3","progress":0.9333907437330771,"total":856,"current":827}
+{"_e":"metro:bundling:progress","_t":1787098830291,"id":"2","progress":0.833754539735194,"total":748,"current":683}
+{"_e":"metro:bundling:progress","_t":1787098830291,"id":"3","progress":0.9333907437330771,"total":856,"current":827}
+{"_e":"metro:bundling:progress","_t":1787098830390,"id":"2","progress":0.833754539735194,"total":813,"current":727}
+{"_e":"metro:bundling:progress","_t":1787098830390,"id":"3","progress":0.9333907437330771,"total":856,"current":827}
+{"_e":"metro:bundling:progress","_t":1787098830491,"id":"2","progress":0.833754539735194,"total":837,"current":749}
+{"_e":"metro:bundling:progress","_t":1787098830491,"id":"3","progress":0.9333907437330771,"total":856,"current":827}
+{"_e":"metro:bundling:progress","_t":1787098830597,"id":"2","progress":0.833754539735194,"total":855,"current":776}
+{"_e":"metro:bundling:progress","_t":1787098830597,"id":"3","progress":0.9333907437330771,"total":856,"current":827}
+{"_e":"metro:bundling:progress","_t":1787098830699,"id":"2","progress":0.833754539735194,"total":855,"current":776}
+{"_e":"metro:bundling:progress","_t":1787098830699,"id":"3","progress":0.9601810180705971,"total":895,"current":877}
+{"_e":"metro:bundling:progress","_t":1787098830802,"id":"2","progress":0.9496072910890876,"total":862,"current":840}
+{"_e":"metro:bundling:progress","_t":1787098830802,"id":"3","progress":0.9601810180705971,"total":895,"current":877}
+{"_e":"metro:bundling:progress","_t":1787098830901,"id":"2","progress":0.9794877245190775,"total":873,"current":864}
+{"_e":"metro:bundling:progress","_t":1787098830901,"id":"3","progress":0.9601810180705971,"total":895,"current":877}
+{"_e":"metro:bundling:progress","_t":1787098831010,"id":"2","progress":0.9794877245190775,"total":873,"current":864}
+{"_e":"metro:bundling:progress","_t":1787098831010,"id":"3","progress":0.976204205498478,"total":919,"current":908}
+{"_e":"metro:bundling:progress","_t":1787098831117,"id":"2","progress":0.999,"total":899,"current":899}
+{"_e":"metro:bundling:progress","_t":1787098831118,"id":"3","progress":0.976204205498478,"total":919,"current":908}
+{"_e":"metro:bundling:progress","_t":1787098831222,"id":"2","progress":0.999,"total":899,"current":899}
+{"_e":"metro:bundling:progress","_t":1787098831223,"id":"3","progress":0.999,"total":934,"current":934}
+{"_e":"metro:bundling:done","_t":1787098831239,"id":"2","total":899,"ms":10356.5371}
+{"_e":"metro:bundling:progress","_t":1787098831239,"id":"3","progress":0.999,"total":934,"current":934}
+{"_e":"metro:bundling:done","_t":1787098831326,"id":"3","total":934,"ms":10442.8271}
+{"_e":"metro:bundling:started","_t":1787098831616,"id":"4","platform":"web","environment":null,"entry":"node_modules\\expo-router\\entry.js"}
+{"_e":"metro:bundling:progress","_t":1787098831616,"id":"4","progress":0,"total":1,"current":0}
+{"_e":"metro:bundling:progress","_t":1787098831617,"id":"4","progress":0,"total":1,"current":0}
+{"_e":"metro:bundling:progress","_t":1787098831720,"id":"4","progress":0.1111111111111111,"total":12,"current":4}
+{"_e":"metro:bundling:progress","_t":1787098831821,"id":"4","progress":0.1111111111111111,"total":129,"current":31}
+{"_e":"metro:bundling:progress","_t":1787098831922,"id":"4","progress":0.171048620637098,"total":162,"current":67}
+{"_e":"metro:bundling:progress","_t":1787098832022,"id":"4","progress":0.28027681660899656,"total":204,"current":108}
+{"_e":"metro:bundling:progress","_t":1787098832122,"id":"4","progress":0.3719151744719927,"total":264,"current":161}
+{"_e":"metro:bundling:progress","_t":1787098832222,"id":"4","progress":0.3719151744719927,"total":355,"current":199}
+{"_e":"metro:bundling:progress","_t":1787098832323,"id":"4","progress":0.3719151744719927,"total":437,"current":236}
+{"_e":"metro:bundling:progress","_t":1787098832423,"id":"4","progress":0.3719151744719927,"total":469,"current":277}
+{"_e":"metro:bundling:progress","_t":1787098832523,"id":"4","progress":0.4189902851795776,"total":499,"current":323}
+{"_e":"metro:bundling:progress","_t":1787098832624,"id":"4","progress":0.4436293241309654,"total":545,"current":363}
+{"_e":"metro:bundling:progress","_t":1787098832726,"id":"4","progress":0.4781830360226956,"total":577,"current":399}
+{"_e":"metro:bundling:progress","_t":1787098832827,"id":"4","progress":0.4929832503395202,"total":611,"current":429}
+{"_e":"metro:bundling:progress","_t":1787098832928,"id":"4","progress":0.5325693069825411,"total":618,"current":451}
+{"_e":"metro:bundling:progress","_t":1787098833028,"id":"4","progress":0.5509143165772926,"total":644,"current":478}
+{"_e":"metro:bundling:progress","_t":1787098833129,"id":"4","progress":0.5738518834373639,"total":664,"current":503}
+{"_e":"metro:bundling:progress","_t":1787098833229,"id":"4","progress":0.6069497025419146,"total":688,"current":536}
+{"_e":"metro:bundling:progress","_t":1787098833329,"id":"4","progress":0.6526283073908912,"total":713,"current":576}
+{"_e":"metro:bundling:progress","_t":1787098833429,"id":"4","progress":0.6526283073908912,"total":763,"current":611}
+{"_e":"metro:bundling:progress","_t":1787098833529,"id":"4","progress":0.6856928690498834,"total":791,"current":655}
+{"_e":"metro:bundling:progress","_t":1787098833630,"id":"4","progress":0.7413358266423993,"total":813,"current":700}
+{"_e":"metro:bundling:progress","_t":1787098833736,"id":"4","progress":0.7944234404536862,"total":828,"current":738}
+{"_e":"metro:bundling:progress","_t":1787098833837,"id":"4","progress":0.8336483931947068,"total":851,"current":777}
+{"_e":"metro:bundling:progress","_t":1787098833943,"id":"4","progress":0.8454555728171731,"total":857,"current":788}
+{"_e":"metro:bundling:progress","_t":1787098834062,"id":"4","progress":0.8476027607090485,"total":857,"current":789}
+{"_e":"metro:bundling:progress","_t":1787098834162,"id":"4","progress":0.8860680040415223,"total":869,"current":818}
+{"_e":"metro:bundling:progress","_t":1787098834263,"id":"4","progress":0.9219495211877184,"total":879,"current":844}
+{"_e":"metro:bundling:progress","_t":1787098834363,"id":"4","progress":0.9533139066278133,"total":889,"current":868}
+{"_e":"metro:bundling:progress","_t":1787098834478,"id":"4","progress":0.9867404781687407,"total":902,"current":896}
+{"_e":"metro:bundling:done","_t":1787098834583,"id":"4","total":902,"ms":2967.2467}
+{"_e":"metro:client_log","_t":1787098834756,"level":"info","data":["%cDownload the React DevTools for a better development experience: https://react.dev/link/react-devtools","font-weight:bold"]}
+{"_e":"metro:client_log","_t":1787098834756,"level":"log","data":["Running application \"main\" with appParams:\n","{\"hydrate\": undefined, \"rootTag\": \"#root\"}","\nDevelopment-level warnings: ON.\nPerformance optimizations: OFF."]}
+{"_e":"metro:client_log","_t":1787098834758,"level":"warn","data":["Route \"./copas.tsx\" is missing the required default export. Ensure a React component is exported as default."]}
+{"_e":"metro:client_log","_t":1787098834758,"level":"warn","data":["Route \"./espadas.tsx\" is missing the required default export. Ensure a React component is exported as default."]}
+{"_e":"metro:client_log","_t":1787098834758,"level":"warn","data":["Route \"./ouros.tsx\" is missing the required default export. Ensure a React component is exported as default."]}
+{"_e":"metro:client_log","_t":1787098834758,"level":"warn","data":["Route \"./paus.tsx\" is missing the required default export. Ensure a React component is exported as default."]}
+{"_e":"metro:client_log","_t":1787098836216,"level":"error","data":["[Error: Element type is invalid: expected a string (for built-in components) or a class/function (for composite components) but got: undefined. You likely forgot to export your component from the file it's defined in, or you might have mixed up default and named imports.\n\nCheck the render method of `WrappedScreenComponent`.]","createFiberFromTypeAndProps@http://localhost:8081/node_modules/expo-router/entry.bundle?platform=web&dev=true&hot=false&lazy=true&transform.routerRoot=src%2Fapp&transform.reactCompiler=true:8272:26\ncreateFiberFromElement@http://localhost:8081/node_modules/expo-router/entry.bundle?platform=web&dev=true&hot=false&lazy=true&transform.routerRoot=src%2Fapp&transform.reactCompiler=true:8283:14\nreconcileChildFibersImpl@http://localhost:8081/node_modules/expo-router/entry.bundle?platform=web&dev=true&hot=false&lazy=true&transform.routerRoot=src%2Fapp&transform.reactCompiler=true:9283:381\ncreateChildReconciler/<@http://localhost:8081/node_modules/expo-router/entry.bundle?platform=web&dev=true&hot=false&lazy=true&transform.routerRoot=src%2Fapp&transform.reactCompiler=true:9341:57\nreconcileChildren@http://localhost:8081/node_modules/expo-router/entry.bundle?platform=web&dev=true&hot=false&lazy=true&transform.routerRoot=src%2Fapp&transform.reactCompiler=true:10900:49\nupdateFunctionComponent@http://localhost:8081/node_modules/expo-router/entry.bundle?platform=web&dev=true&hot=false&lazy=true&transform.routerRoot=src%2Fapp&transform.reactCompiler=true:11086:24\nbeginWork@http://localhost:8081/node_modules/expo-router/entry.bundle?platform=web&dev=true&hot=false&lazy=true&transform.routerRoot=src%2Fapp&transform.reactCompiler=true:11650:18\nrunWithFiberInDEV@http://localhost:8081/node_modules/expo-router/entry.bundle?platform=web&dev=true&hot=false&lazy=true&transform.routerRoot=src%2Fapp&transform.reactCompiler=true:6169:127\nperformUnitOfWork@http://localhost:8081/node_modules/expo-router/entry.bundle?platform=web&dev=true&hot=false&lazy=true&transform.routerRoot=src%2Fapp&transform.reactCompiler=true:14077:95\nworkLoopSync@http://localhost:8081/node_modules/expo-router/entry.bundle?platform=web&dev=true&hot=false&lazy=true&transform.routerRoot=src%2Fapp&transform.reactCompiler=true:13972:57\nrenderRootSync@http://localhost:8081/node_modules/expo-router/entry.bundle?platform=web&dev=true&hot=false&lazy=true&transform.routerRoot=src%2Fapp&transform.reactCompiler=true:13957:9\nperformWorkOnRoot@http://localhost:8081/node_modules/expo-router/entry.bundle?platform=web&dev=true&hot=false&lazy=true&transform.routerRoot=src%2Fapp&transform.reactCompiler=true:13630:35\nperformSyncWorkOnRoot@http://localhost:8081/node_modules/expo-router/entry.bundle?platform=web&dev=true&hot=false&lazy=true&transform.routerRoot=src%2Fapp&transform.reactCompiler=true:14740:24\nflushSyncWorkAcrossRoots_impl@http://localhost:8081/node_modules/expo-router/entry.bundle?platform=web&dev=true&hot=false&lazy=true&transform.routerRoot=src%2Fapp&transform.reactCompiler=true:14655:308\nprocessRootScheduleInMicrotask@http://localhost:8081/node_modules/expo-router/entry.bundle?platform=web&dev=true&hot=false&lazy=true&transform.routerRoot=src%2Fapp&transform.reactCompiler=true:14676:104\nscheduleImmediateRootScheduleTask/<@http://localhost:8081/node_modules/expo-router/entry.bundle?platform=web&dev=true&hot=false&lazy=true&transform.routerRoot=src%2Fapp&transform.reactCompiler=true:14751:154\n","\nWrappedScreenComponent@http://localhost:8081/node_modules/expo-router/entry.bundle?platform=web&dev=true&hot=false&lazy=true&transform.routerRoot=src%2Fapp&transform.reactCompiler=true:80892:36\nBaseRoute@http://localhost:8081/node_modules/expo-router/entry.bundle?platform=web&dev=true&hot=false&lazy=true&transform.routerRoot=src%2Fapp&transform.reactCompiler=true:80954:47\nSceneView@http://localhost:8081/node_modules/expo-router/entry.bundle?platform=web&dev=true&hot=false&lazy=true&transform.routerRoot=src%2Fapp&transform.reactCompiler=true:47779:77\nrender@http://localhost:8081/node_modules/expo-router/entry.bundle?platform=web&dev=true&hot=false&lazy=true&transform.routerRoot=src%2Fapp&transform.reactCompiler=true:47544:43\nuseDescriptors/descriptors<@http://localhost:8081/node_modules/expo-router/entry.bundle?platform=web&dev=true&hot=false&lazy=true&transform.routerRoot=src%2Fapp&transform.reactCompiler=true:47576:29\nuseDescriptors@http://localhost:8081/node_modules/expo-router/entry.bundle?platform=web&dev=true&hot=false&lazy=true&transform.routerRoot=src%2Fapp&transform.reactCompiler=true:47573:32\nuseNavigationBuilder@http://localhost:8081/node_modules/expo-router/entry.bundle?platform=web&dev=true&hot=false&lazy=true&transform.routerRoot=src%2Fapp&transform.reactCompiler=true:47143:45\nBottomTabNavigator@http://localhost:8081/node_modules/expo-router/entry.bundle?platform=web&dev=true&hot=false&lazy=true&transform.routerRoot=src%2Fapp&transform.reactCompiler=true:81594:43\nwithLayoutContext/<@http://localhost:8081/node_modules/expo-router/entry.bundle?platform=web&dev=true&hot=false&lazy=true&transform.routerRoot=src%2Fapp&transform.reactCompiler=true:72064:41\nTabs<@http://localhost:8081/node_modules/expo-router/entry.bundle?platform=web&dev=true&hot=false&lazy=true&transform.routerRoot=src%2Fapp&transform.reactCompiler=true:99517:34\nTabLayout@http://localhost:8081/node_modules/expo-router/entry.bundle?platform=web&dev=true&hot=false&lazy=true&transform.routerRoot=src%2Fapp&transform.reactCompiler=true:24050:38\nWrappedScreenComponent@http://localhost:8081/node_modules/expo-router/entry.bundle?platform=web&dev=true&hot=false&lazy=true&transform.routerRoot=src%2Fapp&transform.reactCompiler=true:80892:36\nBaseRoute@http://localhost:8081/node_modules/expo-router/entry.bundle?platform=web&dev=true&hot=false&lazy=true&transform.routerRoot=src%2Fapp&transform.reactCompiler=true:80954:47\nSceneView@http://localhost:8081/node_modules/expo-router/entry.bundle?platform=web&dev=true&hot=false&lazy=true&transform.routerRoot=src%2Fapp&transform.reactCompiler=true:47779:77\nrender@http://localhost:8081/node_modules/expo-router/entry.bundle?platform=web&dev=true&hot=false&lazy=true&transform.routerRoot=src%2Fapp&transform.reactCompiler=true:47544:43\nuseDescriptors/descriptors<@http://localhost:8081/node_modules/expo-router/entry.bundle?platform=web&dev=true&hot=false&lazy=true&transform.routerRoot=src%2Fapp&transform.reactCompiler=true:47576:29\nuseDescriptors@http://localhost:8081/node_modules/expo-router/entry.bundle?platform=web&dev=true&hot=false&lazy=true&transform.routerRoot=src%2Fapp&transform.reactCompiler=true:47573:32\nuseNavigationBuilder@http://localhost:8081/node_modules/expo-router/entry.bundle?platform=web&dev=true&hot=false&lazy=true&transform.routerRoot=src%2Fapp&transform.reactCompiler=true:47143:45\nContent@http://localhost:8081/node_modules/expo-router/entry.bundle?platform=web&dev=true&hot=false&lazy=true&transform.routerRoot=src%2Fapp&transform.reactCompiler=true:97778:43\nContextNavigator@http://localhost:8081/node_modules/expo-router/entry.bundle?platform=web&dev=true&hot=false&lazy=true&transform.routerRoot=src%2Fapp&transform.reactCompiler=true:97751:45\nExpoRoot@http://localhost:8081/node_modules/expo-router/entry.bundle?platform=web&dev=true&hot=false&lazy=true&transform.routerRoot=src%2Fapp&transform.reactCompiler=true:97686:34\nApp@http://localhost:8081/node_modules/expo-router/entry.bundle?platform=web&dev=true&hot=false&lazy=true&transform.routerRoot=src%2Fapp&transform.reactCompiler=true:23927:39\nWithDevTools@http://localhost:8081/node_modules/expo-router/entry.bundle?platform=web&dev=true&hot=false&lazy=true&transform.routerRoot=src%2Fapp&transform.reactCompiler=true:77308:45"]}
+{"_e":"metro:client_log","_t":1787098836218,"level":"warn","data":["An error occurred in the <WrappedScreenComponent> component.\n\nConsider adding an error boundary to your tree to customize error handling behavior.\nVisit https://react.dev/link/error-boundaries to learn more about error boundaries.\n"]}
+{"_e":"metro:bundling:started","_t":1787098843369,"id":"b","platform":"web","environment":null,"entry":"node_modules\\expo-router\\entry.js"}
+{"_e":"metro:bundling:progress","_t":1787098843369,"id":"b","progress":0,"total":1,"current":0}
+{"_e":"metro:bundling:started","_t":1787098843369,"id":"c","platform":"web","environment":"node","entry":"node_modules\\expo\\node_modules\\@expo\\cli\\node_modules\\@expo\\router-server\\node\\render.js"}
+{"_e":"metro:bundling:progress","_t":1787098843369,"id":"b","progress":0,"total":1,"current":0}
+{"_e":"metro:bundling:progress","_t":1787098843369,"id":"c","progress":0,"total":1,"current":0}
+{"_e":"metro:bundling:done","_t":1787098843391,"id":"c","total":1,"ms":21.6122}
+{"_e":"metro:bundling:progress","_t":1787098843391,"id":"b","progress":0,"total":1,"current":0}
+{"_e":"metro:bundling:done","_t":1787098843545,"id":"b","total":1,"ms":176.4909}
+{"_e":"metro:bundling:started","_t":1787098843566,"id":"d","platform":"web","environment":null,"entry":"node_modules\\expo-router\\entry.js"}
+{"_e":"metro:bundling:progress","_t":1787098843566,"id":"d","progress":0,"total":1,"current":0}
+{"_e":"metro:bundling:done","_t":1787098843588,"id":"d","total":1,"ms":22.1133}
+{"_e":"metro:client_log","_t":1787098843751,"level":"info","data":["%cDownload the React DevTools for a better development experience: https://react.dev/link/react-devtools","font-weight:bold"]}
+{"_e":"metro:client_log","_t":1787098843751,"level":"log","data":["Running application \"main\" with appParams:\n","{\"hydrate\": undefined, \"rootTag\": \"#root\"}","\nDevelopment-level warnings: ON.\nPerformance optimizations: OFF."]}
+{"_e":"metro:client_log","_t":1787098843755,"level":"warn","data":["Route \"./copas.tsx\" is missing the required default export. Ensure a React component is exported as default."]}
+{"_e":"metro:client_log","_t":1787098843755,"level":"warn","data":["Route \"./espadas.tsx\" is missing the required default export. Ensure a React component is exported as default."]}
+{"_e":"metro:client_log","_t":1787098843755,"level":"warn","data":["Route \"./ouros.tsx\" is missing the required default export. Ensure a React component is exported as default."]}
+{"_e":"metro:client_log","_t":1787098843755,"level":"warn","data":["Route \"./paus.tsx\" is missing the required default export. Ensure a React component is exported as default."]}
+{"_e":"metro:client_log","_t":1787098846021,"level":"error","data":["[Error: Element type is invalid: expected a string (for built-in components) or a class/function (for composite components) but got: undefined. You likely forgot to export your component from the file it's defined in, or you might have mixed up default and named imports.\n\nCheck the render method of `WrappedScreenComponent`.]","createFiberFromTypeAndProps@http://localhost:8081/node_modules/expo-router/entry.bundle?platform=web&dev=true&hot=false&lazy=true&transform.routerRoot=src%2Fapp&transform.reactCompiler=true:8272:26\ncreateFiberFromElement@http://localhost:8081/node_modules/expo-router/entry.bundle?platform=web&dev=true&hot=false&lazy=true&transform.routerRoot=src%2Fapp&transform.reactCompiler=true:8283:14\nreconcileChildFibersImpl@http://localhost:8081/node_modules/expo-router/entry.bundle?platform=web&dev=true&hot=false&lazy=true&transform.routerRoot=src%2Fapp&transform.reactCompiler=true:9283:381\ncreateChildReconciler/<@http://localhost:8081/node_modules/expo-router/entry.bundle?platform=web&dev=true&hot=false&lazy=true&transform.routerRoot=src%2Fapp&transform.reactCompiler=true:9341:57\nreconcileChildren@http://localhost:8081/node_modules/expo-router/entry.bundle?platform=web&dev=true&hot=false&lazy=true&transform.routerRoot=src%2Fapp&transform.reactCompiler=true:10900:49\nupdateFunctionComponent@http://localhost:8081/node_modules/expo-router/entry.bundle?platform=web&dev=true&hot=false&lazy=true&transform.routerRoot=src%2Fapp&transform.reactCompiler=true:11086:24\nbeginWork@http://localhost:8081/node_modules/expo-router/entry.bundle?platform=web&dev=true&hot=false&lazy=true&transform.routerRoot=src%2Fapp&transform.reactCompiler=true:11650:18\nrunWithFiberInDEV@http://localhost:8081/node_modules/expo-router/entry.bundle?platform=web&dev=true&hot=false&lazy=true&transform.routerRoot=src%2Fapp&transform.reactCompiler=true:6169:127\nperformUnitOfWork@http://localhost:8081/node_modules/expo-router/entry.bundle?platform=web&dev=true&hot=false&lazy=true&transform.routerRoot=src%2Fapp&transform.reactCompiler=true:14077:95\nworkLoopSync@http://localhost:8081/node_modules/expo-router/entry.bundle?platform=web&dev=true&hot=false&lazy=true&transform.routerRoot=src%2Fapp&transform.reactCompiler=true:13972:57\nrenderRootSync@http://localhost:8081/node_modules/expo-router/entry.bundle?platform=web&dev=true&hot=false&lazy=true&transform.routerRoot=src%2Fapp&transform.reactCompiler=true:13957:9\nperformWorkOnRoot@http://localhost:8081/node_modules/expo-router/entry.bundle?platform=web&dev=true&hot=false&lazy=true&transform.routerRoot=src%2Fapp&transform.reactCompiler=true:13630:35\nperformSyncWorkOnRoot@http://localhost:8081/node_modules/expo-router/entry.bundle?platform=web&dev=true&hot=false&lazy=true&transform.routerRoot=src%2Fapp&transform.reactCompiler=true:14740:24\nflushSyncWorkAcrossRoots_impl@http://localhost:8081/node_modules/expo-router/entry.bundle?platform=web&dev=true&hot=false&lazy=true&transform.routerRoot=src%2Fapp&transform.reactCompiler=true:14655:308\nprocessRootScheduleInMicrotask@http://localhost:8081/node_modules/expo-router/entry.bundle?platform=web&dev=true&hot=false&lazy=true&transform.routerRoot=src%2Fapp&transform.reactCompiler=true:14676:104\nscheduleImmediateRootScheduleTask/<@http://localhost:8081/node_modules/expo-router/entry.bundle?platform=web&dev=true&hot=false&lazy=true&transform.routerRoot=src%2Fapp&transform.reactCompiler=true:14751:154\n","\nWrappedScreenComponent@http://localhost:8081/node_modules/expo-router/entry.bundle?platform=web&dev=true&hot=false&lazy=true&transform.routerRoot=src%2Fapp&transform.reactCompiler=true:80892:36\nBaseRoute@http://localhost:8081/node_modules/expo-router/entry.bundle?platform=web&dev=true&hot=false&lazy=true&transform.routerRoot=src%2Fapp&transform.reactCompiler=true:80954:47\nSceneView@http://localhost:8081/node_modules/expo-router/entry.bundle?platform=web&dev=true&hot=false&lazy=true&transform.routerRoot=src%2Fapp&transform.reactCompiler=true:47779:77\nrender@http://localhost:8081/node_modules/expo-router/entry.bundle?platform=web&dev=true&hot=false&lazy=true&transform.routerRoot=src%2Fapp&transform.reactCompiler=true:47544:43\nuseDescriptors/descriptors<@http://localhost:8081/node_modules/expo-router/entry.bundle?platform=web&dev=true&hot=false&lazy=true&transform.routerRoot=src%2Fapp&transform.reactCompiler=true:47576:29\nuseDescriptors@http://localhost:8081/node_modules/expo-router/entry.bundle?platform=web&dev=true&hot=false&lazy=true&transform.routerRoot=src%2Fapp&transform.reactCompiler=true:47573:32\nuseNavigationBuilder@http://localhost:8081/node_modules/expo-router/entry.bundle?platform=web&dev=true&hot=false&lazy=true&transform.routerRoot=src%2Fapp&transform.reactCompiler=true:47143:45\nBottomTabNavigator@http://localhost:8081/node_modules/expo-router/entry.bundle?platform=web&dev=true&hot=false&lazy=true&transform.routerRoot=src%2Fapp&transform.reactCompiler=true:81594:43\nwithLayoutContext/<@http://localhost:8081/node_modules/expo-router/entry.bundle?platform=web&dev=true&hot=false&lazy=true&transform.routerRoot=src%2Fapp&transform.reactCompiler=true:72064:41\nTabs<@http://localhost:8081/node_modules/expo-router/entry.bundle?platform=web&dev=true&hot=false&lazy=true&transform.routerRoot=src%2Fapp&transform.reactCompiler=true:99517:34\nTabLayout@http://localhost:8081/node_modules/expo-router/entry.bundle?platform=web&dev=true&hot=false&lazy=true&transform.routerRoot=src%2Fapp&transform.reactCompiler=true:24050:38\nWrappedScreenComponent@http://localhost:8081/node_modules/expo-router/entry.bundle?platform=web&dev=true&hot=false&lazy=true&transform.routerRoot=src%2Fapp&transform.reactCompiler=true:80892:36\nBaseRoute@http://localhost:8081/node_modules/expo-router/entry.bundle?platform=web&dev=true&hot=false&lazy=true&transform.routerRoot=src%2Fapp&transform.reactCompiler=true:80954:47\nSceneView@http://localhost:8081/node_modules/expo-router/entry.bundle?platform=web&dev=true&hot=false&lazy=true&transform.routerRoot=src%2Fapp&transform.reactCompiler=true:47779:77\nrender@http://localhost:8081/node_modules/expo-router/entry.bundle?platform=web&dev=true&hot=false&lazy=true&transform.routerRoot=src%2Fapp&transform.reactCompiler=true:47544:43\nuseDescriptors/descriptors<@http://localhost:8081/node_modules/expo-router/entry.bundle?platform=web&dev=true&hot=false&lazy=true&transform.routerRoot=src%2Fapp&transform.reactCompiler=true:47576:29\nuseDescriptors@http://localhost:8081/node_modules/expo-router/entry.bundle?platform=web&dev=true&hot=false&lazy=true&transform.routerRoot=src%2Fapp&transform.reactCompiler=true:47573:32\nuseNavigationBuilder@http://localhost:8081/node_modules/expo-router/entry.bundle?platform=web&dev=true&hot=false&lazy=true&transform.routerRoot=src%2Fapp&transform.reactCompiler=true:47143:45\nContent@http://localhost:8081/node_modules/expo-router/entry.bundle?platform=web&dev=true&hot=false&lazy=true&transform.routerRoot=src%2Fapp&transform.reactCompiler=true:97778:43\nContextNavigator@http://localhost:8081/node_modules/expo-router/entry.bundle?platform=web&dev=true&hot=false&lazy=true&transform.routerRoot=src%2Fapp&transform.reactCompiler=true:97751:45\nExpoRoot@http://localhost:8081/node_modules/expo-router/entry.bundle?platform=web&dev=true&hot=false&lazy=true&transform.routerRoot=src%2Fapp&transform.reactCompiler=true:97686:34\nApp@http://localhost:8081/node_modules/expo-router/entry.bundle?platform=web&dev=true&hot=false&lazy=true&transform.routerRoot=src%2Fapp&transform.reactCompiler=true:23927:39\nWithDevTools@http://localhost:8081/node_modules/expo-router/entry.bundle?platform=web&dev=true&hot=false&lazy=true&transform.routerRoot=src%2Fapp&transform.reactCompiler=true:77308:45"]}
+{"_e":"metro:client_log","_t":1787098846023,"level":"warn","data":["An error occurred in the <WrappedScreenComponent> component.\n\nConsider adding an error boundary to your tree to customize error handling behavior.\nVisit https://react.dev/link/error-boundaries to learn more about error boundaries.\n"]}
+{"_e":"metro:client_log","_t":1787098890121,"level":"warn","data":["Route \"./espadas.tsx\" is missing the required default export. Ensure a React component is exported as default."]}
+{"_e":"metro:client_log","_t":1787098890121,"level":"warn","data":["Route \"./ouros.tsx\" is missing the required default export. Ensure a React component is exported as default."]}
+{"_e":"metro:client_log","_t":1787098890121,"level":"warn","data":["Route \"./paus.tsx\" is missing the required default export. Ensure a React component is exported as default."]}
+{"_e":"metro:bundling:started","_t":1787098893355,"id":"i","platform":"web","environment":null,"entry":"node_modules\\expo-router\\entry.js"}
+{"_e":"metro:bundling:progress","_t":1787098893355,"id":"i","progress":0,"total":1,"current":0}
+{"_e":"metro:bundling:started","_t":1787098893355,"id":"j","platform":"web","environment":"node","entry":"node_modules\\expo\\node_modules\\@expo\\cli\\node_modules\\@expo\\router-server\\node\\render.js"}
+{"_e":"metro:bundling:progress","_t":1787098893355,"id":"i","progress":0,"total":1,"current":0}
+{"_e":"metro:bundling:progress","_t":1787098893356,"id":"j","progress":0,"total":1,"current":0}
+{"_e":"metro:bundling:done","_t":1787098893400,"id":"j","total":1,"ms":44.776}
+{"_e":"metro:bundling:progress","_t":1787098893400,"id":"i","progress":0,"total":1,"current":0}
+{"_e":"metro:bundling:progress","_t":1787098893688,"id":"i","progress":0,"total":1,"current":0}
+{"_e":"metro:bundling:done","_t":1787098893701,"id":"i","total":1,"ms":345.9255}
+{"_e":"metro:bundling:started","_t":1787098893715,"id":"k","platform":"web","environment":null,"entry":"node_modules\\expo-router\\entry.js"}
+{"_e":"metro:bundling:progress","_t":1787098893715,"id":"k","progress":0,"total":1,"current":0}
+{"_e":"metro:bundling:done","_t":1787098893742,"id":"k","total":1,"ms":26.5141}
+{"_e":"metro:client_log","_t":1787098893951,"level":"info","data":["%cDownload the React DevTools for a better development experience: https://react.dev/link/react-devtools","font-weight:bold"]}
+{"_e":"metro:client_log","_t":1787098893951,"level":"log","data":["Running application \"main\" with appParams:\n","{\"hydrate\": undefined, \"rootTag\": \"#root\"}","\nDevelopment-level warnings: ON.\nPerformance optimizations: OFF."]}
+{"_e":"metro:client_log","_t":1787098893951,"level":"warn","data":["Route \"./espadas.tsx\" is missing the required default export. Ensure a React component is exported as default."]}
+{"_e":"metro:client_log","_t":1787098893951,"level":"warn","data":["Route \"./ouros.tsx\" is missing the required default export. Ensure a React component is exported as default."]}
+{"_e":"metro:client_log","_t":1787098893951,"level":"warn","data":["Route \"./paus.tsx\" is missing the required default export. Ensure a React component is exported as default."]}
+{"_e":"metro:bundling:started","_t":1787098893996,"id":"n","platform":"web","environment":null,"entry":"node_modules\\expo-router\\entry.js"}
+{"_e":"metro:bundling:progress","_t":1787098893996,"id":"n","progress":0,"total":1,"current":0}
+{"_e":"metro:bundling:started","_t":1787098893996,"id":"o","platform":"web","environment":"node","entry":"node_modules\\expo\\node_modules\\@expo\\cli\\node_modules\\@expo\\router-server\\node\\render.js"}
+{"_e":"metro:bundling:progress","_t":1787098893996,"id":"n","progress":0,"total":1,"current":0}
+{"_e":"metro:bundling:progress","_t":1787098893996,"id":"o","progress":0,"total":1,"current":0}
+{"_e":"metro:bundling:done","_t":1787098894028,"id":"o","total":1,"ms":31.6933}
+{"_e":"metro:bundling:progress","_t":1787098894028,"id":"n","progress":0,"total":1,"current":0}
+{"_e":"metro:bundling:progress","_t":1787098894263,"id":"n","progress":0,"total":1,"current":0}
+{"_e":"metro:bundling:done","_t":1787098894274,"id":"n","total":1,"ms":277.6858}
+{"_e":"metro:bundling:started","_t":1787098894285,"id":"p","platform":"web","environment":null,"entry":"node_modules\\expo-router\\entry.js"}
+{"_e":"metro:bundling:progress","_t":1787098894285,"id":"p","progress":0,"total":1,"current":0}
+{"_e":"metro:bundling:done","_t":1787098894303,"id":"p","total":1,"ms":18.5326}
+{"_e":"metro:client_log","_t":1787098894462,"level":"info","data":["%cDownload the React DevTools for a better development experience: https://react.dev/link/react-devtools","font-weight:bold"]}
+{"_e":"metro:client_log","_t":1787098894462,"level":"log","data":["Running application \"main\" with appParams:\n","{\"hydrate\": undefined, \"rootTag\": \"#root\"}","\nDevelopment-level warnings: ON.\nPerformance optimizations: OFF."]}
+{"_e":"metro:client_log","_t":1787098894463,"level":"warn","data":["Route \"./espadas.tsx\" is missing the required default export. Ensure a React component is exported as default."]}
+{"_e":"metro:client_log","_t":1787098894463,"level":"warn","data":["Route \"./ouros.tsx\" is missing the required default export. Ensure a React component is exported as default."]}
+{"_e":"metro:client_log","_t":1787098894463,"level":"warn","data":["Route \"./paus.tsx\" is missing the required default export. Ensure a React component is exported as default."]}
+{"_e":"metro:client_log","_t":1787098920845,"level":"warn","data":["Route \"./espadas.tsx\" is missing the required default export. Ensure a React component is exported as default."]}
+{"_e":"metro:client_log","_t":1787098920845,"level":"warn","data":["Route \"./paus.tsx\" is missing the required default export. Ensure a React component is exported as default."]}
+{"_e":"metro:client_log","_t":1787098922486,"level":"warn","data":["Route \"./espadas.tsx\" is missing the required default export. Ensure a React component is exported as default."]}
+{"_e":"metro:bundling:started","_t":1787098926162,"id":"r","platform":"web","environment":null,"entry":"node_modules\\expo-router\\entry.js"}
+{"_e":"metro:bundling:progress","_t":1787098926162,"id":"r","progress":0,"total":1,"current":0}
+{"_e":"metro:bundling:started","_t":1787098926162,"id":"s","platform":"web","environment":"node","entry":"node_modules\\expo\\node_modules\\@expo\\cli\\node_modules\\@expo\\router-server\\node\\render.js"}
+{"_e":"metro:bundling:progress","_t":1787098926162,"id":"r","progress":0,"total":1,"current":0}
+{"_e":"metro:bundling:progress","_t":1787098926162,"id":"s","progress":0,"total":1,"current":0}
+{"_e":"metro:bundling:done","_t":1787098926229,"id":"s","total":1,"ms":66.6195}
+{"_e":"metro:bundling:progress","_t":1787098926229,"id":"r","progress":0,"total":1,"current":0}
+{"_e":"metro:bundling:progress","_t":1787098926480,"id":"r","progress":0,"total":1,"current":0}
+{"_e":"metro:bundling:done","_t":1787098926500,"id":"r","total":1,"ms":337.6153}
+{"_e":"metro:bundling:started","_t":1787098926525,"id":"t","platform":"web","environment":null,"entry":"node_modules\\expo-router\\entry.js"}
+{"_e":"metro:bundling:progress","_t":1787098926525,"id":"t","progress":0,"total":1,"current":0}
+{"_e":"metro:bundling:done","_t":1787098926548,"id":"t","total":1,"ms":23.6316}
+{"_e":"metro:client_log","_t":1787098926717,"level":"info","data":["%cDownload the React DevTools for a better development experience: https://react.dev/link/react-devtools","font-weight:bold"]}
+{"_e":"metro:client_log","_t":1787098926717,"level":"log","data":["Running application \"main\" with appParams:\n","{\"hydrate\": undefined, \"rootTag\": \"#root\"}","\nDevelopment-level warnings: ON.\nPerformance optimizations: OFF."]}
+{"_e":"metro:bundling:started","_t":1787098926771,"id":"w","platform":"web","environment":null,"entry":"node_modules\\expo-router\\entry.js"}
+{"_e":"metro:bundling:progress","_t":1787098926771,"id":"w","progress":0,"total":1,"current":0}
+{"_e":"metro:bundling:started","_t":1787098926771,"id":"x","platform":"web","environment":"node","entry":"node_modules\\expo\\node_modules\\@expo\\cli\\node_modules\\@expo\\router-server\\node\\render.js"}
+{"_e":"metro:bundling:progress","_t":1787098926771,"id":"w","progress":0,"total":1,"current":0}
+{"_e":"metro:bundling:progress","_t":1787098926771,"id":"x","progress":0,"total":1,"current":0}
+{"_e":"metro:bundling:done","_t":1787098926787,"id":"x","total":1,"ms":16.1088}
+{"_e":"metro:bundling:progress","_t":1787098926787,"id":"w","progress":0,"total":1,"current":0}
+{"_e":"metro:bundling:progress","_t":1787098927011,"id":"w","progress":0,"total":1,"current":0}
+{"_e":"metro:bundling:done","_t":1787098927033,"id":"w","total":1,"ms":261.8493}
+{"_e":"metro:bundling:started","_t":1787098927055,"id":"y","platform":"web","environment":null,"entry":"node_modules\\expo-router\\entry.js"}
+{"_e":"metro:bundling:progress","_t":1787098927055,"id":"y","progress":0,"total":1,"current":0}
+{"_e":"metro:bundling:done","_t":1787098927072,"id":"y","total":1,"ms":16.6393}
+{"_e":"metro:client_log","_t":1787098927254,"level":"info","data":["%cDownload the React DevTools for a better development experience: https://react.dev/link/react-devtools","font-weight:bold"]}
+{"_e":"metro:client_log","_t":1787098927254,"level":"log","data":["Running application \"main\" with appParams:\n","{\"hydrate\": undefined, \"rootTag\": \"#root\"}","\nDevelopment-level warnings: ON.\nPerformance optimizations: OFF."]}
+{"_e":"metro:bundling:started","_t":1787098927482,"id":"11","platform":"web","environment":null,"entry":"node_modules\\expo-router\\entry.js"}
+{"_e":"metro:bundling:progress","_t":1787098927482,"id":"11","progress":0,"total":1,"current":0}
+{"_e":"metro:bundling:started","_t":1787098927483,"id":"12","platform":"web","environment":"node","entry":"node_modules\\expo\\node_modules\\@expo\\cli\\node_modules\\@expo\\router-server\\node\\render.js"}
+{"_e":"metro:bundling:progress","_t":1787098927483,"id":"11","progress":0,"total":1,"current":0}
+{"_e":"metro:bundling:progress","_t":1787098927483,"id":"12","progress":0,"total":1,"current":0}
+{"_e":"metro:bundling:done","_t":1787098927520,"id":"12","total":1,"ms":37.5166}
+{"_e":"metro:bundling:progress","_t":1787098927520,"id":"11","progress":0,"total":1,"current":0}
+{"_e":"metro:bundling:progress","_t":1787098927785,"id":"11","progress":0,"total":1,"current":0}
+{"_e":"metro:bundling:done","_t":1787098927798,"id":"11","total":1,"ms":315.9791}
+{"_e":"metro:bundling:started","_t":1787098927827,"id":"13","platform":"web","environment":null,"entry":"node_modules\\expo-router\\entry.js"}
+{"_e":"metro:bundling:progress","_t":1787098927827,"id":"13","progress":0,"total":1,"current":0}
+{"_e":"metro:bundling:progress","_t":1787098927827,"id":"13","progress":0,"total":1,"current":0}
+{"_e":"metro:bundling:done","_t":1787098927877,"id":"13","total":1,"ms":49.7182}
+{"_e":"metro:client_log","_t":1787098928050,"level":"info","data":["%cDownload the React DevTools for a better development experience: https://react.dev/link/react-devtools","font-weight:bold"]}
+{"_e":"metro:client_log","_t":1787098928050,"level":"log","data":["Running application \"main\" with appParams:\n","{\"hydrate\": undefined, \"rootTag\": \"#root\"}","\nDevelopment-level warnings: ON.\nPerformance optimizations: OFF."]}
+{"_e":"metro:bundling:started","_t":1787098934648,"id":"16","platform":"web","environment":null,"entry":"node_modules\\expo-router\\entry.js"}
+{"_e":"metro:bundling:progress","_t":1787098934649,"id":"16","progress":0,"total":1,"current":0}
+{"_e":"metro:bundling:started","_t":1787098934649,"id":"17","platform":"web","environment":"node","entry":"node_modules\\expo\\node_modules\\@expo\\cli\\node_modules\\@expo\\router-server\\node\\render.js"}
+{"_e":"metro:bundling:progress","_t":1787098934649,"id":"16","progress":0,"total":1,"current":0}
+{"_e":"metro:bundling:progress","_t":1787098934649,"id":"17","progress":0,"total":1,"current":0}
+{"_e":"metro:bundling:done","_t":1787098934703,"id":"17","total":1,"ms":54.3327}
+{"_e":"metro:bundling:progress","_t":1787098934703,"id":"16","progress":0,"total":1,"current":0}
+{"_e":"metro:bundling:progress","_t":1787098934986,"id":"16","progress":0,"total":1,"current":0}
+{"_e":"metro:bundling:done","_t":1787098934994,"id":"16","total":1,"ms":345.5742}
+{"_e":"metro:bundling:started","_t":1787098935012,"id":"18","platform":"web","environment":null,"entry":"node_modules\\expo-router\\entry.js"}
+{"_e":"metro:bundling:progress","_t":1787098935012,"id":"18","progress":0,"total":1,"current":0}
+{"_e":"metro:bundling:done","_t":1787098935036,"id":"18","total":1,"ms":24.1542}
+{"_e":"metro:client_log","_t":1787098935209,"level":"info","data":["%cDownload the React DevTools for a better development experience: https://react.dev/link/react-devtools","font-weight:bold"]}
+{"_e":"metro:client_log","_t":1787098935209,"level":"log","data":["Running application \"main\" with appParams:\n","{\"hydrate\": undefined, \"rootTag\": \"#root\"}","\nDevelopment-level warnings: ON.\nPerformance optimizations: OFF."]}
+{"_e":"metro:bundling:started","_t":1787098935236,"id":"1a","platform":"web","environment":null,"entry":"node_modules\\expo-router\\entry.js"}
+{"_e":"metro:bundling:progress","_t":1787098935236,"id":"1a","progress":0,"total":1,"current":0}
+{"_e":"metro:bundling:started","_t":1787098935236,"id":"1b","platform":"web","environment":"node","entry":"node_modules\\expo\\node_modules\\@expo\\cli\\node_modules\\@expo\\router-server\\node\\render.js"}
+{"_e":"metro:bundling:progress","_t":1787098935236,"id":"1a","progress":0,"total":1,"current":0}
+{"_e":"metro:bundling:progress","_t":1787098935236,"id":"1b","progress":0,"total":1,"current":0}
+{"_e":"metro:bundling:done","_t":1787098935266,"id":"1b","total":1,"ms":30.3894}
+{"_e":"metro:bundling:progress","_t":1787098935267,"id":"1a","progress":0,"total":1,"current":0}
+{"_e":"metro:bundling:progress","_t":1787098935488,"id":"1a","progress":0,"total":1,"current":0}
+{"_e":"metro:bundling:done","_t":1787098935499,"id":"1a","total":1,"ms":262.705}
+{"_e":"metro:bundling:started","_t":1787098935511,"id":"1c","platform":"web","environment":null,"entry":"node_modules\\expo-router\\entry.js"}
+{"_e":"metro:bundling:progress","_t":1787098935511,"id":"1c","progress":0,"total":1,"current":0}
+{"_e":"metro:bundling:progress","_t":1787098935512,"id":"1c","progress":0,"total":1,"current":0}
+{"_e":"metro:bundling:done","_t":1787098935530,"id":"1c","total":1,"ms":18.4243}
+{"_e":"metro:client_log","_t":1787098935685,"level":"info","data":["%cDownload the React DevTools for a better development experience: https://react.dev/link/react-devtools","font-weight:bold"]}
+{"_e":"metro:client_log","_t":1787098935685,"level":"log","data":["Running application \"main\" with appParams:\n","{\"hydrate\": undefined, \"rootTag\": \"#root\"}","\nDevelopment-level warnings: ON.\nPerformance optimizations: OFF."]}
+{"_e":"metro:bundling:started","_t":1787098936471,"id":"1e","platform":"web","environment":null,"entry":"node_modules\\expo-router\\entry.js"}
+{"_e":"metro:bundling:progress","_t":1787098936471,"id":"1e","progress":0,"total":1,"current":0}
+{"_e":"metro:bundling:started","_t":1787098936471,"id":"1f","platform":"web","environment":"node","entry":"node_modules\\expo\\node_modules\\@expo\\cli\\node_modules\\@expo\\router-server\\node\\render.js"}
+{"_e":"metro:bundling:progress","_t":1787098936471,"id":"1e","progress":0,"total":1,"current":0}
+{"_e":"metro:bundling:progress","_t":1787098936471,"id":"1f","progress":0,"total":1,"current":0}
+{"_e":"metro:bundling:done","_t":1787098936495,"id":"1f","total":1,"ms":23.8329}
+{"_e":"metro:bundling:progress","_t":1787098936495,"id":"1e","progress":0,"total":1,"current":0}
+{"_e":"metro:bundling:progress","_t":1787098936753,"id":"1e","progress":0,"total":1,"current":0}
+{"_e":"metro:bundling:done","_t":1787098936762,"id":"1e","total":1,"ms":291.5092}
+{"_e":"metro:bundling:started","_t":1787098936775,"id":"1g","platform":"web","environment":null,"entry":"node_modules\\expo-router\\entry.js"}
+{"_e":"metro:bundling:progress","_t":1787098936776,"id":"1g","progress":0,"total":1,"current":0}
+{"_e":"metro:bundling:done","_t":1787098936800,"id":"1g","total":1,"ms":24.6117}
+{"_e":"metro:client_log","_t":1787098936957,"level":"info","data":["%cDownload the React DevTools for a better development experience: https://react.dev/link/react-devtools","font-weight:bold"]}
+{"_e":"metro:client_log","_t":1787098936957,"level":"log","data":["Running application \"main\" with appParams:\n","{\"hydrate\": undefined, \"rootTag\": \"#root\"}","\nDevelopment-level warnings: ON.\nPerformance optimizations: OFF."]}
+{"_e":"metro:bundling:started","_t":1787098940613,"id":"1i","platform":"web","environment":null,"entry":"node_modules\\expo-router\\entry.js"}
+{"_e":"metro:bundling:progress","_t":1787098940613,"id":"1i","progress":0,"total":1,"current":0}
+{"_e":"metro:bundling:started","_t":1787098940613,"id":"1j","platform":"web","environment":"node","entry":"node_modules\\expo\\node_modules\\@expo\\cli\\node_modules\\@expo\\router-server\\node\\render.js"}
+{"_e":"metro:bundling:progress","_t":1787098940613,"id":"1i","progress":0,"total":1,"current":0}
+{"_e":"metro:bundling:progress","_t":1787098940613,"id":"1j","progress":0,"total":1,"current":0}
+{"_e":"metro:bundling:done","_t":1787098940639,"id":"1j","total":1,"ms":25.8844}
+{"_e":"metro:bundling:progress","_t":1787098940639,"id":"1i","progress":0,"total":1,"current":0}
+{"_e":"metro:bundling:progress","_t":1787098940917,"id":"1i","progress":0,"total":1,"current":0}
+{"_e":"metro:bundling:done","_t":1787098940944,"id":"1i","total":1,"ms":331.1293}
+{"_e":"metro:bundling:started","_t":1787098940981,"id":"1k","platform":"web","environment":null,"entry":"node_modules\\expo-router\\entry.js"}
+{"_e":"metro:bundling:progress","_t":1787098940981,"id":"1k","progress":0,"total":1,"current":0}
+{"_e":"metro:bundling:done","_t":1787098941009,"id":"1k","total":1,"ms":27.9208}
+{"_e":"metro:client_log","_t":1787098941199,"level":"info","data":["%cDownload the React DevTools for a better development experience: https://react.dev/link/react-devtools","font-weight:bold"]}
+{"_e":"metro:client_log","_t":1787098941200,"level":"log","data":["Running application \"main\" with appParams:\n","{\"hydrate\": undefined, \"rootTag\": \"#root\"}","\nDevelopment-level warnings: ON.\nPerformance optimizations: OFF."]}
+{"_e":"metro:bundling:started","_t":1787098941235,"id":"1m","platform":"web","environment":null,"entry":"node_modules\\expo-router\\entry.js"}
+{"_e":"metro:bundling:progress","_t":1787098941236,"id":"1m","progress":0,"total":1,"current":0}
+{"_e":"metro:bundling:started","_t":1787098941236,"id":"1n","platform":"web","environment":"node","entry":"node_modules\\expo\\node_modules\\@expo\\cli\\node_modules\\@expo\\router-server\\node\\render.js"}
+{"_e":"metro:bundling:progress","_t":1787098941236,"id":"1m","progress":0,"total":1,"current":0}
+{"_e":"metro:bundling:progress","_t":1787098941236,"id":"1n","progress":0,"total":1,"current":0}
+{"_e":"metro:bundling:done","_t":1787098941276,"id":"1n","total":1,"ms":39.7926}
+{"_e":"metro:bundling:progress","_t":1787098941276,"id":"1m","progress":0,"total":1,"current":0}
+{"_e":"metro:bundling:progress","_t":1787098941508,"id":"1m","progress":0,"total":1,"current":0}
+{"_e":"metro:bundling:done","_t":1787098941519,"id":"1m","total":1,"ms":283.349}
+{"_e":"metro:bundling:started","_t":1787098941540,"id":"1o","platform":"web","environment":null,"entry":"node_modules\\expo-router\\entry.js"}
+{"_e":"metro:bundling:progress","_t":1787098941540,"id":"1o","progress":0,"total":1,"current":0}
+{"_e":"metro:bundling:progress","_t":1787098941541,"id":"1o","progress":0,"total":1,"current":0}
+{"_e":"metro:bundling:done","_t":1787098941563,"id":"1o","total":1,"ms":23.14}
+{"_e":"metro:client_log","_t":1787098941723,"level":"info","data":["%cDownload the React DevTools for a better development experience: https://react.dev/link/react-devtools","font-weight:bold"]}
+{"_e":"metro:client_log","_t":1787098941723,"level":"log","data":["Running application \"main\" with appParams:\n","{\"hydrate\": undefined, \"rootTag\": \"#root\"}","\nDevelopment-level warnings: ON.\nPerformance optimizations: OFF."]}
+{"_e":"metro:bundling:started","_t":1787098942365,"id":"1q","platform":"web","environment":null,"entry":"node_modules\\expo-router\\entry.js"}
+{"_e":"metro:bundling:progress","_t":1787098942365,"id":"1q","progress":0,"total":1,"current":0}
+{"_e":"metro:bundling:started","_t":1787098942365,"id":"1r","platform":"web","environment":"node","entry":"node_modules\\expo\\node_modules\\@expo\\cli\\node_modules\\@expo\\router-server\\node\\render.js"}
+{"_e":"metro:bundling:progress","_t":1787098942365,"id":"1q","progress":0,"total":1,"current":0}
+{"_e":"metro:bundling:progress","_t":1787098942365,"id":"1r","progress":0,"total":1,"current":0}
+{"_e":"metro:bundling:done","_t":1787098942389,"id":"1r","total":1,"ms":24.0703}
+{"_e":"metro:bundling:progress","_t":1787098942389,"id":"1q","progress":0,"total":1,"current":0}
+{"_e":"metro:bundling:progress","_t":1787098942616,"id":"1q","progress":0,"total":1,"current":0}
+{"_e":"metro:bundling:done","_t":1787098942629,"id":"1q","total":1,"ms":263.9198}
+{"_e":"metro:bundling:started","_t":1787098942659,"id":"1s","platform":"web","environment":null,"entry":"node_modules\\expo-router\\entry.js"}
+{"_e":"metro:bundling:progress","_t":1787098942659,"id":"1s","progress":0,"total":1,"current":0}
+{"_e":"metro:bundling:done","_t":1787098942692,"id":"1s","total":1,"ms":33.2469}
+{"_e":"metro:client_log","_t":1787098942853,"level":"info","data":["%cDownload the React DevTools for a better development experience: https://react.dev/link/react-devtools","font-weight:bold"]}
+{"_e":"metro:client_log","_t":1787098942853,"level":"log","data":["Running application \"main\" with appParams:\n","{\"hydrate\": undefined, \"rootTag\": \"#root\"}","\nDevelopment-level warnings: ON.\nPerformance optimizations: OFF."]}
+{"_e":"root:init","_t":1787175913313,"format":"v0-jsonl","version":"57.0.16"}
+{"_e":"env:mode","_t":1787175913330,"nodeEnv":"development","babelEnv":"development","mode":"development"}
+{"_e":"env:load","_t":1787175913357,"mode":"development","files":[],"env":{}}
+{"_e":"devserver:start","_t":1787175920113,"mode":"development","web":true,"baseUrl":"","asyncRoutes":false,"routerRoot":"../..\\..\\src\\app","serverComponents":false,"serverActions":false,"serverRendering":true,"apiRoutes":false,"exporting":false}
+{"_e":"metro:config","_t":1787175926593,"serverRoot":"../..\\..","projectRoot":"../..\\..","exporting":false,"flags":{"autolinkingModuleResolution":false,"serverActions":false,"serverComponents":false,"reactCompiler":true,"optimizeGraph":false,"treeshaking":false,"logbox":false}}
+{"_e":"expo:dev-tools-plugin:load","_t":1787175929241,"plugins":[]}
+{"_e":"metro:instantiate","_t":1787175936821,"atlas":false,"workers":6,"host":"::","port":8081}
+{"_e":"metro:bundling:started","_t":1787175942461,"id":"2","platform":"web","environment":null,"entry":"node_modules\\expo-router\\entry.js"}
+{"_e":"metro:bundling:progress","_t":1787175942462,"id":"2","progress":0,"total":1,"current":0}
+{"_e":"metro:bundling:started","_t":1787175942463,"id":"3","platform":"web","environment":"node","entry":"node_modules\\expo\\node_modules\\@expo\\cli\\node_modules\\@expo\\router-server\\node\\render.js"}
+{"_e":"metro:bundling:progress","_t":1787175942463,"id":"2","progress":0,"total":1,"current":0}
+{"_e":"metro:bundling:progress","_t":1787175942463,"id":"3","progress":0,"total":1,"current":0}
+{"_e":"metro:bundling:progress","_t":1787175942468,"id":"2","progress":0,"total":1,"current":0}
+{"_e":"metro:bundling:progress","_t":1787175942468,"id":"3","progress":0,"total":1,"current":0}
+{"_e":"metro:bundling:progress","_t":1787175942572,"id":"2","progress":0,"total":1,"current":0}
+{"_e":"metro:bundling:progress","_t":1787175942572,"id":"3","progress":0.1111111111111111,"total":132,"current":44}
+{"_e":"metro:bundling:progress","_t":1787175942672,"id":"2","progress":0,"total":1,"current":0}
+{"_e":"metro:bundling:progress","_t":1787175942672,"id":"3","progress":0.140625,"total":296,"current":111}
+{"_e":"metro:bundling:progress","_t":1787175942779,"id":"2","progress":0.29928973318053204,"total":393,"current":215}
+{"_e":"metro:bundling:progress","_t":1787175942779,"id":"3","progress":0.140625,"total":296,"current":111}
+{"_e":"metro:bundling:progress","_t":1787175942878,"id":"2","progress":0.29928973318053204,"total":393,"current":215}
+{"_e":"metro:bundling:progress","_t":1787175942878,"id":"3","progress":0.3268803103320204,"total":467,"current":267}
+{"_e":"metro:bundling:progress","_t":1787175942979,"id":"2","progress":0.3784864545641087,"total":447,"current":275}
+{"_e":"metro:bundling:progress","_t":1787175942979,"id":"3","progress":0.3268803103320204,"total":467,"current":267}
+{"_e":"metro:bundling:progress","_t":1787175943079,"id":"2","progress":0.3784864545641087,"total":447,"current":275}
+{"_e":"metro:bundling:progress","_t":1787175943079,"id":"3","progress":0.5036420395421437,"total":620,"current":440}
+{"_e":"metro:bundling:progress","_t":1787175943179,"id":"2","progress":0.7566238347190728,"total":630,"current":548}
+{"_e":"metro:bundling:progress","_t":1787175943179,"id":"3","progress":0.5036420395421437,"total":620,"current":440}
+{"_e":"metro:bundling:progress","_t":1787175943279,"id":"2","progress":0.8226711220999404,"total":656,"current":595}
+{"_e":"metro:bundling:progress","_t":1787175943279,"id":"3","progress":0.5036420395421437,"total":620,"current":440}
+{"_e":"metro:bundling:progress","_t":1787175943379,"id":"2","progress":0.8226711220999404,"total":656,"current":595}
+{"_e":"metro:bundling:progress","_t":1787175943379,"id":"3","progress":0.930496840512638,"total":848,"current":818}
+{"_e":"metro:bundling:progress","_t":1787175943487,"id":"2","progress":0.8226711220999404,"total":656,"current":595}
+{"_e":"metro:bundling:progress","_t":1787175943487,"id":"3","progress":0.9978201641358134,"total":917,"current":916}
+{"_e":"metro:bundling:progress","_t":1787175946498,"id":"2","progress":0.8226711220999404,"total":656,"current":595}
+{"_e":"metro:bundling:progress","_t":1787175946498,"id":"3","progress":0.999,"total":917,"current":917}
+{"_e":"metro:bundling:done","_t":1787175946626,"id":"3","total":917,"ms":4163.2152}
+{"_e":"metro:bundling:progress","_t":1787175946626,"id":"2","progress":0.8226711220999404,"total":656,"current":595}
+{"_e":"metro:bundling:progress","_t":1787175946906,"id":"2","progress":0.8226711220999404,"total":656,"current":595}
+{"_e":"metro:bundling:progress","_t":1787175946947,"id":"2","progress":0.999,"total":838,"current":838}
+{"_e":"metro:bundling:done","_t":1787175947026,"id":"2","total":838,"ms":4564.4627}
+{"_e":"metro:bundling:started","_t":1787175947048,"id":"4","platform":"web","environment":null,"entry":"node_modules\\expo-router\\entry.js"}
+{"_e":"metro:bundling:progress","_t":1787175947048,"id":"4","progress":0,"total":1,"current":0}
+{"_e":"metro:bundling:progress","_t":1787175947049,"id":"4","progress":0,"total":1,"current":0}
+{"_e":"metro:bundling:progress","_t":1787175947149,"id":"4","progress":0.18230021461936624,"total":267,"current":114}
+{"_e":"metro:bundling:progress","_t":1787175947249,"id":"4","progress":0.4676977323953282,"total":484,"current":331}
+{"_e":"metro:bundling:progress","_t":1787175947349,"id":"4","progress":0.803144338907989,"total":655,"current":587}
+{"_e":"metro:bundling:progress","_t":1787175947449,"id":"4","progress":0.8970484872506277,"total":870,"current":824}
+{"_e":"metro:bundling:done","_t":1787175947498,"id":"4","total":870,"ms":449.89}
+{"_e":"metro:client_log","_t":1787175947667,"level":"info","data":["%cDownload the React DevTools for a better development experience: https://react.dev/link/react-devtools","font-weight:bold"]}
+{"_e":"metro:client_log","_t":1787175947667,"level":"log","data":["Running application \"main\" with appParams:\n","{\"hydrate\": undefined, \"rootTag\": \"#root\"}","\nDevelopment-level warnings: ON.\nPerformance optimizations: OFF."]}
+{"_e":"metro:bundling:failed","_t":1787176010349,"id":null,"message":"SyntaxError: C:\\Users\\JotaLTS\\Modulo3-2026-2\\naipes\\src\\app\\_layout.tsx: JSX value should be either an expression or a quoted JSX text. (32:79)\n\n  30 |         options={{\n  31 |           title: 'ouros',\n> 32 |           tabBarIcon: ({ color }) => <Ionicons size={28} name=\"diamond\" color= />,\n     |                                                                                ^\n  33 |         }}\n  34 |       />\n  35 |       <Tabs.Screen","importStack":null,"filename":"src\\app\\_layout.tsx","targetModuleName":null,"originModulePath":null}
+{"_e":"metro:client_log","_t":1787176010351,"level":"error","data":["[TransformError: SyntaxError: C:\\Users\\JotaLTS\\Modulo3-2026-2\\naipes\\src\\app\\_layout.tsx: JSX value should be either an expression or a quoted JSX text. (32:79)\n\n  30 |         options={{\n  31 |           title: 'ouros',\n> 32 |           tabBarIcon: ({ color }) => <Ionicons size={28} name=\"diamond\" color= />,\n     |                                                                                ^\n  33 |         }}\n  34 |       />\n  35 |       <Tabs.Screen]"]}
+{"_e":"metro:bundling:failed","_t":1787176010547,"id":null,"message":"SyntaxError: C:\\Users\\JotaLTS\\Modulo3-2026-2\\naipes\\src\\app\\_layout.tsx: JSX value should be either an expression or a quoted JSX text. (32:79)\n\n  30 |         options={{\n  31 |           title: 'ouros',\n> 32 |           tabBarIcon: ({ color }) => <Ionicons size={28} name=\"diamond\" color= />,\n     |                                                                                ^\n  33 |         }}\n  34 |       />\n  35 |       <Tabs.Screen","importStack":null,"filename":"src\\app\\_layout.tsx","targetModuleName":null,"originModulePath":null}
+{"_e":"metro:client_log","_t":1787176010550,"level":"error","data":["[TransformError: SyntaxError: C:\\Users\\JotaLTS\\Modulo3-2026-2\\naipes\\src\\app\\_layout.tsx: JSX value should be either an expression or a quoted JSX text. (32:79)\n\n  30 |         options={{\n  31 |           title: 'ouros',\n> 32 |           tabBarIcon: ({ color }) => <Ionicons size={28} name=\"diamond\" color= />,\n     |                                                                                ^\n  33 |         }}\n  34 |       />\n  35 |       <Tabs.Screen]"]}
+{"_e":"metro:bundling:failed","_t":1787176016816,"id":null,"message":"SyntaxError: C:\\Users\\JotaLTS\\Modulo3-2026-2\\naipes\\src\\app\\_layout.tsx: JSX value should be either an expression or a quoted JSX text. (32:79)\n\n  30 |         options={{\n  31 |           title: 'ouros',\n> 32 |           tabBarIcon: ({ color }) => <Ionicons size={28} name=\"diamond\" color= />,\n     |                                                                                ^\n  33 |         }}\n  34 |       />\n  35 |       <Tabs.Screen","importStack":null,"filename":"src\\app\\_layout.tsx","targetModuleName":null,"originModulePath":null}
+{"_e":"metro:client_log","_t":1787176016825,"level":"error","data":["[TransformError: SyntaxError: C:\\Users\\JotaLTS\\Modulo3-2026-2\\naipes\\src\\app\\_layout.tsx: JSX value should be either an expression or a quoted JSX text. (32:79)\n\n  30 |         options={{\n  31 |           title: 'ouros',\n> 32 |           tabBarIcon: ({ color }) => <Ionicons size={28} name=\"diamond\" color= />,\n     |                                                                                ^\n  33 |         }}\n  34 |       />\n  35 |       <Tabs.Screen]"]}
